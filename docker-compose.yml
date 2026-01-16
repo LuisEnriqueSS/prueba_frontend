@@ -1,0 +1,11 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: prueba-frontend
+    ports:
+      - "3005:80"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
